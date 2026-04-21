@@ -1,0 +1,13 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Archivos de Python (caché)
+__pycache__/
+*.py[cod]
+
+# Flet
+.flet/
+
+assets/foto.jpeg
